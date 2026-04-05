@@ -17,11 +17,11 @@ Welcome to our GitHub learning community! Please add your introduction below fol
 <!-- Add your introduction below this line -->
 
 ### [Your Name Here]
-- **GitHub Username:** @yourusername
-- **Location:** 
-- **Background:** 
-- **Learning Goals:** 
-- **Fun Fact:** 
-- **Date Added:** 
+- **GitHub Username:** @Chinthana1234
+- **Location:** Galle
+- **Background:** software
+- **Learning Goals:** learn web development
+- **Fun Fact:** i can slove rubiik cube in under 1 minites
+- **Date Added:** 2024 april 5
 
 
